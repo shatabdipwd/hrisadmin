@@ -1,0 +1,156 @@
+/* Universal styles and font import */
+body {
+    
+    font-family: 'Kalpurush', sans-serif;
+    font-size: 14px;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: #fff;
+    width: 21cm; /* A4 paper width */
+    height: 29.7cm; /* A4 paper height */
+    padding: 0.5cm 2cm 1cm 2cm; 
+    box-sizing: border-box;
+    position: relative;
+    page-break-inside: avoid;
+}
+
+p, li, .intro-text, .recipient-list {
+    page-break-inside: avoid; /* মাঝখানে ভাঙা আটকাবে */
+  }
+
+/* Header Section */
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    /* margin-bottom: 20px; */
+}
+
+.gov-info p {
+    margin: 0;
+    line-height: 1.5;
+}
+
+.gov-info p:first-child {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.header-details {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    /* margin-top: 20px; */
+    font-size: 12px;
+}
+
+.header-details .memo-no {
+    text-align: left;
+}
+
+.header-details .date {
+    text-align: right;
+}
+
+/* Main Content */
+
+.title {
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.intro-text {
+    text-align: justify;
+    line-height: 1.5;
+    margin-bottom: 15px;
+    padding: 0 10px;
+}
+
+/* Signatures */
+.signatures {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+
+.signature-block {
+    text-align: center;
+    width: 45%;
+}
+
+.role-title {
+    font-weight: bold;
+    margin-bottom: 50px;
+}
+
+.signature-line {
+    border-bottom: 1px #333;
+    height: 1px;
+    margin: 20px 0;
+}
+
+.name {
+    font-weight: bold;
+    text-decoration: none;
+    margin: 0px;
+}
+
+.position, .address {
+    margin: 0 0;
+}
+
+/* Memo Details and Recipient List */
+.memo-details {
+    display: flex;
+    justify-content: space-between;
+    margin-top: -35px;
+    font-size: 12px;
+}
+
+.recipient-list {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    counter-reset: item;
+}
+
+.recipient-list li {
+    margin-bottom: 2px;
+    display: flex;
+    align-items: baseline;
+}
+
+.recipient-list li::before {
+    content: counter(item, bengali) '।';
+    counter-increment: item;
+    font-size: 14px;
+    margin-right: 10px;
+}
+
+.footer {
+    margin-top: 50px;      
+    display: flex;
+    justify-content: flex-end;  
+    width: 100%;
+}
+
+.footer .signature-block {
+    width: 45%;                
+    text-align: center;
+}
+@media print {
+  body, .container {
+    width: 21cm;
+    min-height: 29.7cm;
+  }
+}

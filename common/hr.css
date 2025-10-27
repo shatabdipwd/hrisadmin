@@ -1,0 +1,290 @@
+body
+{
+	bgcolor="#FFFFFF";
+	alink="#339900";
+	link="#00FF00";
+	vlink="#FF3300";
+
+	/*margin-left:1px;
+	margin-right:1px;
+	margin-top:5px;
+	margin-bottom:1px; */
+	margin:0px;
+
+	font-family: Verdana, Arial, sans-serif;
+	font-size: 11px;
+	/*color:#006600;*/
+
+	border-right-color:#00CC66;	
+}
+
+input {
+	border: 1px solid #CBCACC;
+	padding:2px 0px;
+	
+}
+select {
+	border: 1px solid #666666;
+}
+
+textarea{
+	border: 1px solid #cbcacc;
+}
+
+a.MenuLink
+{
+	text-decoration:none;
+	font-family:Verdana, Arial, sans-serif;
+	font-size:11px;
+	color:#CC0000;
+}
+
+a.MenuLink:hover
+{
+	text-decoration:none;
+
+	font-family:Verdana, Arial, sans-serif;
+	font-size:11px;
+	color:#0000FF;
+	text-decoration:underline;
+}
+
+
+tr.HeaderFooter{
+	/*background-color:#1b7106; */
+	border:10px solid;
+
+	border-top-color:#1b7106;
+	border-bottom-color:#1b7106;
+	border-bottom:0px;
+}
+
+h1.HeaderApplicationMain{
+	font-weight:bolder;
+	font-size:30px;
+	color:#005900;
+}
+
+a.HeaderMenu
+{
+	color:#FFFF00;
+	font-weight:bold;
+	text-decoration:none;
+}
+
+a.HeaderMenu:hover
+{
+	color:#FFFF00;
+	font-weight:bold;
+}
+
+a.NormalLink
+{
+	text-decoration:none;
+
+	font-family:Verdana, Arial, sans-serif;
+	font-size:13px;
+	color:#FFFF99;
+}
+
+a.NormalLink:hover
+{
+	text-decoration:none;
+
+	font-family:Verdana, Arial, sans-serif;
+	font-size:13px;
+	color:#0000FF;
+}
+
+tr.SrcTableCap
+{
+	font-family: Verdana, Arial, sans-serif;
+	font-size: 9px;
+	font-variant:normal;
+	font-weight:bold;
+	color: #FFFF99;
+}
+
+tr.SrcTable
+{
+	font-family: Verdana, Arial, sans-serif;
+	font-size: 9px;
+	font-variant:normal;
+	color: #CC0000;
+}
+
+tr.HiRow
+{
+	font-family: Verdana, Arial, sans-serif;
+	font-size: 11px;
+	font-variant:normal;
+	color: #CC0000;
+}
+
+
+tr.MenuCap
+{
+	font-family: Verdana, Arial, sans-serif;
+	font-size: 11px;
+	font-variant:normal;
+	font-weight:bold;
+	color: #FFFF99;
+	background-color:#CC0000
+}
+
+tr.pageHeading{
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-size:18px;
+	font-weight:bold;
+	color:#006600;
+	height:35px;
+	text-align:center;
+}
+
+/********shat*********/
+
+.post-table{
+	width:810px;
+	/*border:0px solid #999999;*/
+	height:400px;
+}
+
+#cboZone{
+	border:1px solid #999999;
+    /*height:400px;*/
+}
+
+#post-list, #post-entry{
+	/*border:1px solid #999999;
+	margin-top:20px;*/
+}
+
+#post-list td{
+	/*border:0px solid #999999;*/
+}
+
+#post-entry input{
+	border:1px solid #999999;
+	width:205px;
+}
+
+#post-entry select, button{
+	border:1px solid #999999;
+	width:210px;
+}
+
+.cancel_btn{
+	width:60px;
+	height:20px;
+	line-height:18px;
+	display:block;
+	text-align:center;
+	border:1px solid #999999;
+	float:left;
+	background:#CCCCCC;
+	color:#000000;
+}
+
+.edit_btn{
+	width:60px;
+	height:20px;
+	line-height:18px;
+	display:block;
+	text-align:center;
+	font-weight:bold;
+	border:1px solid #CC0000;
+	float:left;
+	background:#FFFFCC;
+	color:#CC0000;
+	cursor:pointer;
+}
+
+.menu_arrow{
+	width:10px;
+	height:10px;
+	line-height:13px;
+	text-align:center;
+	border:1px solid #FFFFCC;
+	float:right;
+	margin-left:4px;
+	margin-right:1px;	
+	background:#CC0000;
+	color:#FFFFCC;
+	cursor:pointer;
+}
+
+.pointer_cursor{
+	cursor:pointer;
+}
+
+#office-entry,#office-edit{
+	border:1px solid #999999; 
+}
+
+#office-entry select{
+	width:400px;
+	margin-left:10px;
+}
+
+.office-input{
+	width:175px;
+	margin-left:10px;
+}
+
+#officebox_1, #sel_box_wrap{
+	text-align:center;	
+}
+
+#sel_box_wrap select{
+	width:400px;
+	/*margin-top:20px;*/
+}
+
+#sel_box_wrap span{
+	float:right;
+	/*margin:20px 20px 20px 0;*/
+}
+
+
+table.ReportPDS {
+	font-family:Arial, Verdana, Helvetica, sans-serif;
+	font-size:12px;
+	color:#000000;
+	width:650px;
+}
+
+td.ReportPDSBorderTD {
+	border:1px;
+	border-color:#000000;
+	border-bottom-style:dashed;
+	border-left-style:dashed;
+	border-right-style:dashed;
+	border-top-style:dashed;
+}
+
+table.ReportPDSBorderSubTable {
+	border:1px;
+	border-color:#000000;
+	border-bottom-style:solid;
+	border-left-style:solid;
+	border-right-style:solid;
+	border-top-style:solid;
+}
+
+td.ReportPDSHeadingMain{
+	background-color:#c0c0c0;
+	font-size:14px;
+	font-weight:bold;
+	text-align:left;
+	height:20px;
+}
+
+
+tr.ReportPDSSubHeading{
+	font-size:12px;
+	font-weight:bold;
+	text-align:left;
+}
+td.ReportPDSBold{
+	font-weight:bold;
+}

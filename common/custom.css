@@ -1,0 +1,147 @@
+@charset "utf-8";
+/* CSS Document */
+
+.block_title {
+	font-size:12px;
+	font-weight:bold;
+	margin-top:30px;
+}
+
+.links ul
+{
+	
+	padding:0px 10px;
+	list-style-type:none;
+}
+
+.links ul li:first-child
+{
+	padding-top:0px;
+}
+.links ul li:last-child
+{
+	border-bottom:0px;
+}
+.links ul li {
+	padding:7px 0px;
+	border-bottom:1px dashed #DDDBDB;
+}
+
+.links ul li a
+{
+	color:#000;
+	text-decoration:none;
+}
+
+
+
+.header {
+    background-color: #1b7106;
+    background-image: url("../images/banner1.jpg");
+    background-repeat: no-repeat;
+    display: block;
+    height: 100px;
+    overflow: auto;
+    width: 967px;
+	margin:0px;
+	padding:0px;
+	}
+
+.header_left {
+    color: #007053;
+    float: left;
+    font-size: 30px;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+.header_right {
+    float: right;
+    margin-top: 24px;
+	line-height:16px;
+}
+.header_right a {
+	text-decoration:none;
+	color:yellow;
+}
+
+
+.mainblock table tr th{
+   background-color: rgba(31, 34, 30, 0.09);
+    border-bottom: 1px solid #ced5cf;
+    border-right: 1px solid #ced5cf;
+    border-top: 1px solid #ced5cf;
+    font-weight: 700;
+    text-align: left;
+}
+
+.mainblock table td, .mainblock table th {
+    padding:6px 10px 6px 10px;
+	border:1px solid #ced5cf;
+}
+
+
+mainblock table th:first-child {
+    border-left: 1px solid #ced5cf;
+}
+
+.mainblock table td, {
+    border-bottom: 1px solid #ced5cf;
+    border-right: 1px solid #ced5cf;
+	border-left: 1px solid #ced5cf;
+}
+
+.mainblock table tr:nth-child(2n) td {
+    background-color: rgba(31, 34, 30, 0.02);
+}
+
+
+.button.active {
+    background-color: #1b7106;
+    color: #fff;
+}
+.button {
+    background-color: #ccc;
+    color: #000;
+    float: right;
+    font-weight: bold;
+    margin-right: 10px;
+    padding: 7px 10px;
+    text-align: center;
+    width: 80px;
+	margin:10px;
+}
+
+.button a 
+{
+	color:#000;
+	text-decoration:none;
+}
+
+.button.active a 
+{
+	color:#fff;
+	text-decoration:none;
+}
+
+.page_title {
+	font-size:13px;
+	color:#060;
+	font-weight:bold;
+	float:left;
+	margin:15px 10px;
+}
+
+.left_menu td 
+{
+	border-bottom:1px dashed #ccc;
+}
+
+.left_menu td a {
+line-height:16px;
+}
+
+.mainblock table tr:first-child
+{
+	background-color:rgba(31, 34, 30, 0.09);
+	font-weight:bold;
+}
